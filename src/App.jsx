@@ -13,7 +13,13 @@ function App() {
     <>
       <Header />
       <main>
-        {!quizRunning ? <button onClick={handleQuiz} className='start'>Start</button> : <Quiz setQuizRunning={setQuizRunning} />}
+        {!quizRunning ? (
+          <button onClick={handleQuiz} className="start">
+            Start
+          </button>
+        ) : (
+          <Quiz setQuizRunning={setQuizRunning} />
+        )}
       </main>
     </>
   );
